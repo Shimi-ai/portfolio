@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steve Pachera · Backend Developer in crescita</title>
+<meta name="description" content="Sistemista IT di Verona in transizione verso lo sviluppo backend. Progetti in PHP, MySQL e Python.">
+<style>
+  :root {
+    --teal: #0f766e;
+    --teal-dark: #115e59;
+    --ink: #1f2937;
+    --muted: #64748b;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --line: #e5e7eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 64px 0 24px; }
+  h1 { margin: 0; font-size: 2.4rem; color: var(--teal); }
+  .role { margin: 4px 0 0; font-size: 1.15rem; color: var(--muted); }
+  .links { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 9px 16px; border-radius: 8px;
+    background: var(--teal); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  .btn:hover { background: var(--teal-dark); }
+  .btn.ghost { background: transparent; color: var(--teal); border: 1px solid var(--teal); }
+  .btn.ghost:hover { background: #ecfdf5; }
+  section { padding: 24px 0; }
+  h2 { font-size: 1.3rem; color: var(--teal); margin: 0 0 12px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; margin-bottom: 14px;
+  }
+  .card h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .tags { margin: 8px 0 0; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: .8rem; padding: 2px 9px; border-radius: 999px;
+    background: #ecfdf5; color: var(--teal-dark); border: 1px solid #ccfbf1;
+  }
+  .card a { color: var(--teal); font-weight: 600; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .skills p { margin: 4px 0 0; color: var(--muted); }
+  footer { padding: 32px 0 56px; color: var(--muted); font-size: .9rem; }
+  a { color: var(--teal); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Steve Pachera</h1>
+  <p class="role">Sistemista IT · In transizione verso Backend Developer · Verona</p>
+  <div class="links">
+    <a class="btn" href="https://github.com/spachera-dev">GitHub</a>
+    <a class="btn ghost" href="mailto:pacherasteve@gmail.com">Scrivimi</a>
+  </div>
+</header>
+
+<section>
+  <h2>Chi sono</h2>
+  <p>
+    Lavoro come sistemista IT e ogni giorno metto le mani su database MySQL in produzione:
+    query di correzione dati, ottimizzazione di query e indici, ripristini e migrazioni di sistemi.
+    Dopo anni in ruoli di gestione nel retail sto passando allo sviluppo backend.
+    Studio PHP e API REST con progetti veri e pubblico tutto su GitHub.
+  </p>
+</section>
+
+<section>
+  <h2>Progetti</h2>
+
+  <div class="card">
+    <h3>Lap Times API</h3>
+    <p>
+      API REST in PHP e MySQL per registrare e confrontare i tempi sul giro. CRUD completo con filtri,
+      paginazione, validazione dell'input, query preparate e codici di stato HTTP corretti.
+      Uno script da riga di comando importa i dati delle qualifiche F1 dall'API pubblica Jolpica,
+      e una piccola interfaccia web in HTML e JavaScript mostra la classifica per pista.
+    </p>
+    <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">REST</span><span class="tag">cURL</span><span class="tag">HTML/JS</span></div>
+    <p><a href="https://github.com/spachera-dev/lap-times-api">Codice su GitHub</a></p>
+  </div>
+
+  <div class="card">
+    <h3>S.A.G.E., assistente vocale personale</h3>
+    <p>
+      Assistente vocale in Python con interfaccia HUD web. Riconoscimento vocale, risposte generate
+      con l'API Anthropic e sintesi vocale in italiano, con una semplice memoria locale.
+    </p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">API Anthropic</span><span class="tag">Flask</span><span class="tag">Socket.IO</span></div>
+    <p><a href="URL_VERO">Codice su GitHub</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>Competenze</h2>
+  <div class="skills">
+    <div class="card"><h3>Linguaggi</h3><p>Python, SQL, JavaScript. PHP in studio.</p></div>
+    <div class="card"><h3>Database</h3><p>MySQL: query, indici, ottimizzazione, ripristino.</p></div>
+    <div class="card"><h3>Web e API</h3><p>HTML, CSS, React. API REST in studio.</p></div>
+    <div class="card"><h3>Strumenti</h3><p>Git e GitHub, VS Code, XAMPP.</p></div>
+    <div class="card"><h3>Sistemi</h3><p>Windows Server, Hyper-V, VMware, IIS, NAS.</p></div>
+  </div>
+</section>
+
+<footer>
+  Verona · <a href="mailto:pacherasteve@gmail.com">pacherasteve@gmail.com</a> ·
+  <a href="https://github.com/spachera-dev">github.com/spachera-dev</a>
+</footer>
+
+</div>
+</body>
+</html>
